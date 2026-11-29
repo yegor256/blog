@@ -5,6 +5,7 @@
 layout: post
 title: "Composable Decorators vs. Imperative Utility Methods"
 date: 2015-02-26
+place: Palo Alto, CA
 tags: oop
 categories: jcg
 description: |

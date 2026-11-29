@@ -5,6 +5,7 @@
 layout: post
 title: "If. Then. Throw. Else. WTF?"
 date: 2015-01-21
+place: Palo Alto, CA
 tags: java oop
 categories: jcg
 description: |

@@ -5,6 +5,7 @@
 layout: post
 title: "Immutable Objects Are Not Dumb"
 date: 2014-12-22
+place: Amsterdam, Holland
 tags: oop
 description: |
   Immutable objects are not the same as passive data structures

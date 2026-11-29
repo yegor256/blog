@@ -5,6 +5,7 @@
 layout: post
 title: "Code For the User, Not for Yourself"
 date: 2015-02-12
+place: Palo Alto, CA
 tags: etiquette agile
 categories: jcg
 description: |

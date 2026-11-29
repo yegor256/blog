@@ -5,6 +5,7 @@
 layout: post
 title: "Getters/Setters. Evil. Period."
 date: 2014-09-16
+place: Amsterdam, Holland
 tags: oop
 categories: best jcg
 description: |

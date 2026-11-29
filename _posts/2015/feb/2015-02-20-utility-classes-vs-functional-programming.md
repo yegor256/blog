@@ -5,6 +5,7 @@
 layout: post
 title: "Utility Classes Have Nothing to Do With Functional Programming"
 date: 2015-02-20
+place: Palo Alto, CA
 tags: oop
 categories: jcg
 description: |

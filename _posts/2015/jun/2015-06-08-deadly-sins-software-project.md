@@ -5,6 +5,7 @@
 layout: post
 title: "Seven Deadly Sins of a Software Project"
 date: 2015-06-08
+place: Palo Alto, CA
 tags: management agile
 categories: best
 description: |

@@ -5,6 +5,7 @@
 layout: post
 title: "Five Principles of Bug Tracking"
 date: 2014-11-24
+place: Amsterdam, Holland
 tags: etiquette
 description: |
   Managing work in a ticketing system requires more

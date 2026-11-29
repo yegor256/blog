@@ -5,6 +5,7 @@
 layout: post
 title: "Java Web App Architecture In Takes Framework"
 date: 2015-03-22
+place: Palo Alto, CA
 tags: java pets
 categories: jcg
 description: |

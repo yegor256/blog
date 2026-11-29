@@ -5,6 +5,7 @@
 layout: post
 title: "Get Rid of Java Static Loggers"
 date: 2014-05-23
+place: Amsterdam, Holland
 tags: java jcabi
 description: |
   Using static logger is a very common practice in Java,

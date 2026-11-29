@@ -5,6 +5,7 @@
 layout: post
 title: "How Much Do You Cost?"
 date: 2014-10-29
+place: Amsterdam, Holland
 tags: career
 description: |
   How do you know what hourly rate you are worth? What

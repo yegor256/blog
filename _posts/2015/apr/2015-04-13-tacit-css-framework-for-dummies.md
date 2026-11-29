@@ -5,6 +5,7 @@
 layout: post
 title: "Tacit, a CSS Framework Without Classes"
 date: 2015-04-13
+place: Palo Alto, CA
 tags: pets
 description: |
   Tacit is an open source CSS framework without a single

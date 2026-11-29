@@ -5,6 +5,7 @@
 layout: post
 title: "Don't Create Objects That&nbsp;End&nbsp;With&nbsp;-ER"
 date: 2015-03-09
+place: Palo Alto, CA
 tags: oop
 description: |
   Object names that end with -er are indicators of a

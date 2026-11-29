@@ -5,6 +5,7 @@
 layout: post
 title: "Basic HTTP Auth for S3 Buckets"
 date: 2014-04-21
+place: Amsterdam, Holland
 tags: aws pets
 description: |
   Since Amazon S3 doesn't allow you to secure access

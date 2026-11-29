@@ -5,6 +5,7 @@
 layout: post
 title: "Limit Java Method Execution Time"
 date: 2014-06-20
+place: Amsterdam, Holland
 tags: java aop
 description: |
   Aspect oriented programming with AspectJ and jcabi-aspects can

@@ -5,6 +5,7 @@
 layout: post
 title: "Object-Oriented GitHub API"
 date: 2014-05-14
+place: Amsterdam, Holland
 tags: github jcabi
 description: |
   Since none of the existing Java API-s are truly object-oriented

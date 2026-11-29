@@ -5,6 +5,7 @@
 layout: post
 title: "Software Outsourcing Survival Guide"
 date: 2015-06-15
+place: Palo Alto, CA
 tags: outsourcing
 description: |
   Here is a few basic recommendations that will help prevent

@@ -5,6 +5,7 @@
 layout: post
 title: "Four NOs of a Serious Code Reviewer"
 date: 2015-02-09
+place: Palo Alto, CA
 tags: etiquette agile
 description: |
   It is very important to conduct regular code reviews within every

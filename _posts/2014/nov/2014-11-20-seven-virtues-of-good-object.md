@@ -5,6 +5,7 @@
 layout: post
 title: "Seven Virtues of a Good Object"
 date: 2014-11-20
+place: Amsterdam, Holland
 tags: oop
 categories: best
 description: |

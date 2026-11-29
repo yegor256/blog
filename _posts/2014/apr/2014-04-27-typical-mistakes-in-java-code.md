@@ -5,6 +5,7 @@
 layout: post
 title: "Typical Mistakes in Java Code"
 date: 2014-04-27
+place: Amsterdam, Holland
 tags: java
 description: |
   The article lists the most common programming mistakes

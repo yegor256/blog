@@ -5,6 +5,7 @@
 layout: post
 title: "Deploying to Heroku, in One Click"
 date: 2014-09-13
+place: Amsterdam, Holland
 tags: rultor devops java
 description: |
   This tutorial explains how a Java project can be

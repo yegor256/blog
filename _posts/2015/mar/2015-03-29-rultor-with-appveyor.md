@@ -5,6 +5,7 @@
 layout: post
 title: "How AppVeyor Helps Me to Validate Pull Requests Before Rultor Merges Them"
 date: 2015-03-29
+place: Palo Alto, CA
 tags: devops rultor
 description: |
   AppVeyor is a continuous integration platform for Windows

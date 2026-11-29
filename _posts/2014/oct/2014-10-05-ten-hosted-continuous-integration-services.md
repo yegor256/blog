@@ -5,6 +5,7 @@
 layout: post
 title: "Best Hosted Continuous Integration Services for a Private Repository"
 date: 2014-10-05
+place: Amsterdam, Holland
 tags: devops
 description: |
   I tried to use them all and made a comparison

@@ -5,6 +5,7 @@
 layout: post
 title: "Team Morale: Myths and Reality"
 date: 2015-03-02
+place: Palo Alto, CA
 tags: management agile
 description: |
   Team morale is a key performance driver in any group,

@@ -5,6 +5,7 @@
 layout: post
 title: "ORM Is an Offensive Anti-Pattern"
 date: 2014-12-01
+place: Amsterdam, Holland
 categories: best
 tags: oop
 description: |

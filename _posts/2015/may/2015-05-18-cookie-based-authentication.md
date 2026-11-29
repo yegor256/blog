@@ -5,6 +5,7 @@
 layout: post
 title: "How Cookie-Based Authentication Works in the Takes Framework"
 date: 2015-05-18
+place: Palo Alto, CA
 tags: java pets
 description: |
   Cookie-based authentication is a simple and powerful mechanism

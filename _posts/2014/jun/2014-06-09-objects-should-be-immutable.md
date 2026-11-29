@@ -5,6 +5,7 @@
 layout: post
 title: "Objects Should Be Immutable"
 date: 2014-06-09
+place: Amsterdam, Holland
 tags: oop
 categories: best jcg
 description: |

@@ -5,6 +5,7 @@
 layout: post
 title: "How to Implement an Iterating Adapter"
 date: 2015-04-30
+place: Palo Alto, CA
 tags: java
 categories: jcg
 description: |

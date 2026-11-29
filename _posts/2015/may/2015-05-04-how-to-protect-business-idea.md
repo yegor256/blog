@@ -5,6 +5,7 @@
 layout: post
 title: "How to Protect a Business Idea While Outsourcing"
 date: 2015-05-04
+place: Palo Alto, CA
 tags: outsourcing
 description: |
   How can an entrepreneur protect a business idea when

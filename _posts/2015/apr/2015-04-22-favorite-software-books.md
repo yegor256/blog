@@ -5,6 +5,7 @@
 layout: post
 title: "My Favorite Software Books"
 date: 2015-04-22
+place: Palo Alto, CA
 tags: book-review
 description: |
   I highly recommend you read these books to

@@ -5,6 +5,7 @@
 layout: post
 title: "How an Immutable Object Can Have State and Behavior?"
 date: 2014-12-09
+place: Amsterdam, Holland
 tags: oop
 description: |
   Object state and behavior are two very different things,

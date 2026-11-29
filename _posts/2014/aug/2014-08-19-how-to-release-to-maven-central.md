@@ -5,6 +5,7 @@
 layout: post
 title: "How to Release to Maven Central, in One Click"
 date: 2014-08-19
+place: Amsterdam, Holland
 tags: java rultor devops maven
 description: |
   This tutorial explains how a Java project can be

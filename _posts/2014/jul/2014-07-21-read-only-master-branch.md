@@ -5,6 +5,7 @@
 layout: post
 title: "Master Branch Must Be Read-Only"
 date: 2014-07-21
+place: Amsterdam, Holland
 tags: rultor devops
 description: |
   Continuous integration doesn't work while programmers

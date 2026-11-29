@@ -5,6 +5,7 @@
 layout: post
 title: "Strict Control of Java Code Quality"
 date: 2014-08-13
+place: Amsterdam, Holland
 tags: java pets quality
 description: |
   Qulice.com is a Java Maven plugin that aggregates

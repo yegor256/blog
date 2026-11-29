@@ -5,6 +5,7 @@
 layout: post
 title: "Stop Chatting, Start Coding"
 date: 2014-10-07
+place: Amsterdam, Holland
 tags: xdsd
 description: |
   In XDSD everybody is motivated to produce
