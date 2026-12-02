@@ -81,6 +81,20 @@ figure {
   figcaption::before {
     content: '© ';
   }
+
+  &.picture {
+    @media all and (max-width: $width) {
+      margin-left: calc(50% - 50vw);
+      max-width: none;
+      width: 100vw;
+
+      img {
+        display: block;
+        max-width: none !important;
+        width: 100% !important;
+      }
+    }
+  }
 }
 
 .dinkus {
