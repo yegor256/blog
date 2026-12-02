@@ -38,7 +38,6 @@ gem 'rubocop-minitest', '~>0.41', require: false
 gem 'rubocop-performance', '~>1.27', require: false
 gem 'rubocop-rake', '~>0.7', require: false
 gem 'sass', '~>3.7'
-gem 'scss_lint', '~>0.60'
 gem 'trollop', '~>2.9'
 gem 'uuidtools', '~>3.0'
 gem 'w3c_validators', '~>1.3'
