@@ -62,7 +62,7 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: latest
-      - run: sudo npm install -g html-minifier@5.4.2
+      - run: sudo npm install -g html-minifier@5.5.2
       - run: |
           find gh-pages -name '*.html' -type f -exec \
             html-minifier --collapse-whitespace --remove-comments \

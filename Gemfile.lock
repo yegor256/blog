@@ -92,7 +92,7 @@ GEM
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
     io-event (1.22.3)
-    iri (0.11.8)
+    iri (0.11.9)
     iso-639 (0.3.8)
       csv
     jekyll (4.4.1)
@@ -226,7 +226,7 @@ GEM
     prism (2.1.0-x86_64-darwin)
     prism (2.1.0-x86_64-linux-gnu)
     prism (2.1.0-x86_64-linux-musl)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     pygments.rb (5.0.0)
       logger (~> 1.7)
     qbash (0.8.4)
