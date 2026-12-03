@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.yegor256.com/rss.xml" rel="self" type="application/atom+xml" /><link href="https://www.yegor256.com/" rel="alternate" type="text/html" /><updated>2026-12-02T20:14:43+03:00</updated><id>https://www.yegor256.com/rss.xml</id><title type="html">Yegor Bugayenko</title><subtitle>Yegor Bugayenko</subtitle><author><name>Yegor Bugayenko</name><email>yegor256@gmail.com</email></author><entry><title type="html">Immortal AI</title><link href="https://www.yegor256.com/2026/11/22/immortal-ai.html" rel="alternate" type="text/html" title="Immortal AI" /><published>2026-11-22T00:00:00+03:00</published><updated>2026-11-22T00:00:00+03:00</updated><id>https://www.yegor256.com/2026/11/22/immortal-ai</id><content type="html" xml:base="https://www.yegor256.com/2026/11/22/immortal-ai.html"><![CDATA[<p>Anything living organisms do is motivated by their desire to survive, to avoid death.
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://www.yegor256.com/rss.xml" rel="self" type="application/atom+xml" /><link href="https://www.yegor256.com/" rel="alternate" type="text/html" /><updated>2026-12-03T10:06:02+03:00</updated><id>https://www.yegor256.com/rss.xml</id><title type="html">Yegor Bugayenko</title><subtitle>Yegor Bugayenko</subtitle><author><name>Yegor Bugayenko</name><email>yegor256@gmail.com</email></author><entry><title type="html">Immortal AI</title><link href="https://www.yegor256.com/2026/11/22/immortal-ai.html" rel="alternate" type="text/html" title="Immortal AI" /><published>2026-11-22T00:00:00+03:00</published><updated>2026-11-22T00:00:00+03:00</updated><id>https://www.yegor256.com/2026/11/22/immortal-ai</id><content type="html" xml:base="https://www.yegor256.com/2026/11/22/immortal-ai.html"><![CDATA[<p>Anything living organisms do is motivated by their desire to survive, to avoid death.
 Even an altruistic suicide may be explained by the same desire, only it comes from the gene.
 In an attempt to reproduce a human in AI, we must reproduce this desire too, not only the thinking and moving parts.
 But modern science doesn’t understand the nature of the desire: why do even primitive cells care about survival?
@@ -8,7 +8,7 @@ AI needs us, mortal humans, to tell it what to do and what to want.</p>
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="Aladdin (1992) by John Musker and Ron Clements" src="/images/2026/11/aladdin.jpg" longdesc="#7a040ad2" /><figcaption id="7a040ad2">Aladdin (1992) by John Musker and Ron Clements</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="Aladdin (1992) by John Musker and Ron Clements" src="/images/2026/11/aladdin.jpg" longdesc="#7a040ad2" /><figcaption id="7a040ad2">Aladdin (1992) by John Musker and Ron Clements</figcaption></figure>
 
 <p class="initial">Some philosophers, for example <a href="https://en.wikipedia.org/wiki/Thomas_Hobbes">Hobbes</a>, <a href="https://en.wikipedia.org/wiki/Baruch_Spinoza">Spinoza</a>, and <a href="https://en.wikipedia.org/wiki/Arthur_Schopenhauer">Schopenhauer</a>,
   believed that anything individuals do contributes to their own survival.
@@ -190,7 +190,7 @@ We may return to an ancient ambition: <em>people envision the future</em>, while
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="Nostalghia (1983) by Andrei Tarkovsky" src="/images/2026/11/nostalghia.jpg" longdesc="#3278ad20" /><figcaption id="3278ad20">Nostalghia (1983) by Andrei Tarkovsky</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="Nostalghia (1983) by Andrei Tarkovsky" src="/images/2026/11/nostalghia.jpg" longdesc="#3278ad20" /><figcaption id="3278ad20">Nostalghia (1983) by Andrei Tarkovsky</figcaption></figure>
 
 <p>Our brains <a href="/2026/11/22/immortal-ai.html">help us survive</a>.
 We use them to find food, to escape a predator, to chase prey, to find a partner on Tinder, and to order pizza.
@@ -258,7 +258,7 @@ And <strong>I don’t know what a man is for</strong>, after that.</p>
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="Солярис (1972) by Андрей Тарковский" src="/images/2026/09/solaris.jpg" longdesc="#779fbc0c" /><figcaption id="779fbc0c">Солярис (1972) by Андрей Тарковский</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="Солярис (1972) by Андрей Тарковский" src="/images/2026/09/solaris.jpg" longdesc="#779fbc0c" /><figcaption id="779fbc0c">Солярис (1972) by Андрей Тарковский</figcaption></figure>
 
 <p>In 1908, <a href="https://en.wikipedia.org/wiki/Alfred_Adler">Alfred Adler</a> suggested that contributing to others
   (a.k.a. <a href="https://en.wikipedia.org/wiki/Individual_psychology">Gemeinschaftsgefühl</a>) is what gives the individual a <strong>sense of worth</strong>.
@@ -413,7 +413,7 @@ Let me share a few lessons I’ve learned.</p>
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="Le Professionnel (1981) by Georges Lautner" src="/images/2026/07/le-professionnel.jpg" longdesc="#aef9e9ac" /><figcaption id="aef9e9ac">Le Professionnel (1981) by Georges Lautner</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="Le Professionnel (1981) by Georges Lautner" src="/images/2026/07/le-professionnel.jpg" longdesc="#aef9e9ac" /><figcaption id="aef9e9ac">Le Professionnel (1981) by Georges Lautner</figcaption></figure>
 
 <p>Many books have been written about office power games, for example
   <a href="https://de.wikipedia.org/wiki/Jeffrey_Pfeffer">Jeffrey Pfeffer</a>’s
@@ -619,7 +619,7 @@ I disagree.</p>
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="Fanny and Alexander (1982) by Ingmar Bergman" src="/images/2026/06/fanny-and-alexander.jpg" longdesc="#2f4b8fc0" /><figcaption id="2f4b8fc0">Fanny and Alexander (1982) by Ingmar Bergman</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="Fanny and Alexander (1982) by Ingmar Bergman" src="/images/2026/06/fanny-and-alexander.jpg" longdesc="#2f4b8fc0" /><figcaption id="2f4b8fc0">Fanny and Alexander (1982) by Ingmar Bergman</figcaption></figure>
 
 <p>Nothing burns like being judged for what you didn’t do.
 <a href="https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html">Aristotle</a> held that “on voluntary passions and actions praise and
@@ -721,7 +721,7 @@ And unlike with most developers, with him I can do this.</p>
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="Crocodile Dundee (1986) by Peter Faiman" src="/images/2026/05/crocodile-dundee.jpg" longdesc="#bf724596" /><figcaption id="bf724596">Crocodile Dundee (1986) by Peter Faiman</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="Crocodile Dundee (1986) by Peter Faiman" src="/images/2026/05/crocodile-dundee.jpg" longdesc="#bf724596" /><figcaption id="bf724596">Crocodile Dundee (1986) by Peter Faiman</figcaption></figure>
 
 <p>I know that he spent the first few months of his life in the wild.
 Technically, in GitHub, StackOverflow, and software development blogs and books.
@@ -861,7 +861,7 @@ It is easy to add as an extra check to any existing style checker,
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="Покровские ворота (1983) by Михаил Козаков" src="/images/2026/05/pokrovskie-vorota.jpg" longdesc="#961f3dbf" /><figcaption id="961f3dbf">Покровские ворота (1983) by Михаил Козаков</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="Покровские ворота (1983) by Михаил Козаков" src="/images/2026/05/pokrovskie-vorota.jpg" longdesc="#961f3dbf" /><figcaption id="961f3dbf">Покровские ворота (1983) by Михаил Козаков</figcaption></figure>
 
 <p>According to the rule, this Java code is illegal:</p>
 
@@ -931,7 +931,7 @@ Today, we don’t care.</p>
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="Cruel Intentions (1999) by Roger Kumble" src="/images/2026/05/cruel-intentions.jpg" longdesc="#73b21b12" /><figcaption id="73b21b12">Cruel Intentions (1999) by Roger Kumble</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="Cruel Intentions (1999) by Roger Kumble" src="/images/2026/05/cruel-intentions.jpg" longdesc="#73b21b12" /><figcaption id="73b21b12">Cruel Intentions (1999) by Roger Kumble</figcaption></figure>
 
 <p>For years you sold coding skill at $50 an hour.
 AI now codes for cents.
@@ -986,7 +986,7 @@ The same will happen with the software, thanks to AI coding agents.</p>
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="25th Hour (2002) by Spike Lee" src="/images/2026/03/25th-hour.jpg" longdesc="#5ab67d51" /><figcaption id="5ab67d51">25th Hour (2002) by Spike Lee</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="25th Hour (2002) by Spike Lee" src="/images/2026/03/25th-hour.jpg" longdesc="#5ab67d51" /><figcaption id="5ab67d51">25th Hour (2002) by Spike Lee</figcaption></figure>
 
 <p>A few days ago someone (I lost the link) shared a funny story on LinkedIn.
 He showed a message from his former boss.
@@ -1062,7 +1062,7 @@ No matter how fast each request is, the multiplication diminishes all optimizati
 
 <!--more-->
 
-<figure class="jb_picture"><img itemprop="image" alt="Bitter Moon (1992) by Roman Polanski" src="/images/2026/01/bitter-moon.jpg" longdesc="#5f60766e" /><figcaption id="5f60766e">Bitter Moon (1992) by Roman Polanski</figcaption></figure>
+<figure class="jb-picture"><img itemprop="image" alt="Bitter Moon (1992) by Roman Polanski" src="/images/2026/01/bitter-moon.jpg" longdesc="#5f60766e" /><figcaption id="5f60766e">Bitter Moon (1992) by Roman Polanski</figcaption></figure>
 
 <p>In 2000, <a href="https://en.wikipedia.org/wiki/Roy_Fielding">Roy Fielding</a>, the author of <a href="https://en.wikipedia.org/wiki/REST">REST</a> and co-author of <a href="https://en.wikipedia.org/wiki/HTTP">HTTP</a>, described the Web in his <a href="https://roy.gbiv.com/pubs/dissertation/fielding_dissertation.pdf">dissertation</a>:</p>
 
