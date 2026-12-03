@@ -50,6 +50,9 @@ plugins:
   - jekyll-redirect-from
   # - jekyll-chatgpt-translate
 
+jekyll-bits:
+  picture-class: jb-picture
+
 shorts:
   permalink: :year:month:day:letter.html
 

@@ -81,18 +81,17 @@ figure {
   figcaption::before {
     content: '© ';
   }
+}
 
-  &.picture {
-    @media all and (max-width: $width) {
-      margin-left: calc(50% - 50vw);
-      max-width: none;
-      width: 100vw;
+.jb-picture {
+  @media all and (max-width: $width) {
+    margin-left: calc(50% - 50vw);
+    max-width: none;
+    width: 100vw;
 
-      img {
-        display: block;
-        max-width: none !important;
-        width: 100% !important;
-      }
+    img {
+      display: block;
+      width: 100%;
     }
   }
 }
