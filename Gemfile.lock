@@ -114,8 +114,9 @@ GEM
       safe_yaml (~> 1.0)
       terminal-table (>= 1.8, < 4.0)
       webrick (~> 1.7)
-    jekyll-bits (0.15)
+    jekyll-bits (0.16.0)
       fastimage
+      liquid
     jekyll-chatgpt-translate (0.3.0)
       base64 (~> 0.3)
       elapsed (~> 0.2)
