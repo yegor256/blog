@@ -20,10 +20,7 @@ RUN .github/install-apt.sh \
 
 RUN gem install jgd -v 1.14.0
 
-# Keep the container's .eslintrc.json configuration working with ESLint 9.
-ENV ESLINT_USE_FLAT_CONFIG=false
-
 RUN .github/install-node.sh \
-  && npm install -g eslint@9.39.5 \
+  && npm install -g eslint@10.16.0 \
   && npm install -g cssshrink@0.0.5 \
   && eslint --version
