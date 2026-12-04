@@ -109,6 +109,7 @@ you must know all of them.
 by Steve McConnell.
 This one's an interesting read about software engineering and its most tricky part---estimations.
 At the least, read it to be aware of the problem and possible solutions.
+Not as much about estimating, but software management is general---this is what made this book interesting for me.
 {: .advice}
 
 {% jttu cockburn2000writing %}

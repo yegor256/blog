@@ -3487,6 +3487,7 @@ estate
 estimate
 estimated
 estimates
+estimating
 estimation
 estimations
 estimator
