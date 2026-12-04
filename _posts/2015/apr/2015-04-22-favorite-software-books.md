@@ -17,8 +17,6 @@ keywords:
   - software engineering books
   - books about programming
   - books on programming
-style: |-
-  .advice { clear: both; }
 ---
 
 There are plenty of books about software engineering, but only a few of them rank
