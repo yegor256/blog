@@ -487,9 +487,9 @@
 		<polygon fill = 'rgb( 79,  73,  73)' points = '329.23,230.00 331.61,230.00 331.61,184.24 329.23,184.24 '/>
 	</g>
 	<path stroke='rgb( 79,  73,  73)'  d='M329.23,230.00 L329.23,184.25 L331.60,184.25 L331.60,230.00 L329.23,230.00 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
-		<polygon fill = 'rgb( 79,  73,  73)' points = '332.35,230.00 334.72,230.00 334.72,132.43 332.35,132.43 '/>
+		<polygon fill = 'rgb( 79,  73,  73)' points = '332.35,230.00 334.72,230.00 334.72,131.42 332.35,131.42 '/>
 	</g>
-	<path stroke='rgb( 79,  73,  73)'  d='M332.35,230.00 L332.35,132.44 L334.71,132.44 L334.71,230.00 L332.35,230.00 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
+	<path stroke='rgb( 79,  73,  73)'  d='M332.35,230.00 L332.35,131.43 L334.71,131.43 L334.71,230.00 L332.35,230.00 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
 		<polygon fill = 'rgb( 79,  73,  73)' points = '335.54,230.00 338.00,230.00 338.00,186.20 335.54,186.20 '/>
 	</g>
 	<path stroke='rgb( 79,  73,  73)'  d='M335.54,230.00 L335.54,186.21 L337.99,186.21 L337.99,230.00 L335.54,230.00 Z  '/>	<g stroke='none' shape-rendering='crispEdges'>
