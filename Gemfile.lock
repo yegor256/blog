@@ -242,7 +242,7 @@ GEM
       ffi (~> 1.0)
     redcarpet (3.6.1)
     regexp_parser (2.13.4)
-    rexml (3.4.4)
+    rexml (3.4.5)
     rouge (4.7.0)
     rss (0.3.3)
       rexml
