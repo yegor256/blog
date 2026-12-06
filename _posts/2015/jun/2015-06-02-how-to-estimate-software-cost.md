@@ -5,6 +5,7 @@
 layout: post
 title: "How Much For This Software?"
 date: 2015-06-02
+place: Palo Alto, CA
 tags: management agile outsourcing
 description: |
   The very attempt to estimate a software project

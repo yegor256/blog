@@ -5,6 +5,7 @@
 layout: post
 title: "Constructors Must Be Code-Free"
 date: 2015-05-07
+place: Palo Alto, CA
 tags: java oop
 categories: jcg
 description: |

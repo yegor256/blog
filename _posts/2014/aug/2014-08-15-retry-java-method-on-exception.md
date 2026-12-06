@@ -5,6 +5,7 @@
 layout: post
 title: "How to Retry Java Method Call on Exception"
 date: 2014-08-15
+place: Amsterdam, Holland
 tags: jcabi java aop
 description: |
   @RetryOnFailure annotation from jcabi-aspects allows

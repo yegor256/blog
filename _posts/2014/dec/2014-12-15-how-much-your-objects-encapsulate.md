@@ -5,6 +5,7 @@
 layout: post
 title: "How Much Your Objects Encapsulate?"
 date: 2014-12-15
+place: Amsterdam, Holland
 tags: oop
 description: |
   How much should an object encapsulate and how much should

@@ -12,9 +12,9 @@ name: checkmake
 jobs:
   checkmake:
     timeout-minutes: 15
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: Uno-Takashi/checkmake-action@v2
         with:
           makefile: _latex/Makefile

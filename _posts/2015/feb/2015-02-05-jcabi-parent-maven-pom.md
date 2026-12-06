@@ -5,6 +5,7 @@
 layout: post
 title: "Don't Repeat Yourself in Maven POMs; Use Jcabi-Parent"
 date: 2015-02-05
+place: Palo Alto, CA
 tags: java maven jcabi
 categories: jcg
 description: |

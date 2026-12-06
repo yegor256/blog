@@ -5,6 +5,7 @@
 layout: post
 title: "Two Instruments of a Software Architect"
 date: 2015-05-13
+place: Palo Alto, CA
 tags: architect
 description: |
   A software architect controls a software project through

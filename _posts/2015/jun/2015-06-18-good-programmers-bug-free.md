@@ -5,6 +5,7 @@
 layout: post
 title: "Good Programmers Write Bug-Free Code, Don't They?"
 date: 2015-06-18
+place: Palo Alto, CA
 categories: jcg
 tags: agile management
 description: |

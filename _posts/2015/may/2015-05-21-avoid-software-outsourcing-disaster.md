@@ -5,6 +5,7 @@
 layout: post
 title: "How to Avoid a Software Outsourcing Disaster"
 date: 2015-05-21
+place: Palo Alto, CA
 tags: outsourcing
 description: |
   Software outsourcing is a business technique full of

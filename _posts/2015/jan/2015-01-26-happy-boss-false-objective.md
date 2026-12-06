@@ -5,6 +5,7 @@
 layout: post
 title: "Making Your Boss Happy Is a False Objective"
 date: 2015-01-26
+place: Palo Alto, CA
 tags: management
 categories: jcg
 description: |

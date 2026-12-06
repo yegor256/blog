@@ -5,6 +5,7 @@
 layout: post
 title: "How to Be Honest and Keep a Customer"
 date: 2015-01-05
+place: Palo Alto, CA
 tags: management
 categories: jcg
 description: |

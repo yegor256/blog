@@ -5,6 +5,7 @@
 layout: post
 title: "How to Cut Corners and Stay Cool"
 date: 2015-01-15
+place: Palo Alto, CA
 tags: etiquette agile
 categories: jcg
 description: |

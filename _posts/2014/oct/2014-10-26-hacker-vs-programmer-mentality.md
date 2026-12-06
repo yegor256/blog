@@ -5,6 +5,7 @@
 layout: post
 title: "Are You a Hacker or a Designer?"
 date: 2014-10-26
+place: Amsterdam, Holland
 tags: etiquette
 description: |
   Twenty years ago we worried about performance. Now

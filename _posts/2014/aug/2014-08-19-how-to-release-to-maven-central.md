@@ -5,6 +5,7 @@
 layout: post
 title: "How to Release to Maven Central, in One Click"
 date: 2014-08-19
+place: Amsterdam, Holland
 tags: java rultor devops maven
 description: |
   This tutorial explains how a Java project can be
@@ -52,7 +53,7 @@ artifacts to Maven Central.
 
 ## Register a Project With Sonatype
 
-Create an account in [Sonatype JIRA](https://issues.sonatype.org/)
+Create an account in [Sonatype JIRA](https://web.archive.org/web/20170607113129/https://issues.sonatype.org/)
 and raise a ticket, asking to approve your `groupId`. This
 [OSSRH Guide](http://central.sonatype.org/pages/ossrh-guide.html)
 explains this step in more detail.

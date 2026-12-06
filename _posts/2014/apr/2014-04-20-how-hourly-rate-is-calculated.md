@@ -5,6 +5,7 @@
 layout: post
 title: How Hourly Rate Is Calculated
 date: 2014-04-20
+place: Amsterdam, Holland
 tags: xdsd
 description: |
   In this article, we discuss a very sensitive and

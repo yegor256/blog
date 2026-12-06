@@ -5,6 +5,7 @@
 layout: post
 title: "How to Read MANIFEST.MF Files"
 date: 2014-07-03
+place: Amsterdam, Holland
 tags: java jcabi
 description: |
   When there are many of them, then reading of MANIFEST.MF

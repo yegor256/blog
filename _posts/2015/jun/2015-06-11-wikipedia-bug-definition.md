@@ -5,6 +5,7 @@
 layout: post
 title: "Wikipedia's Definition of a Software Bug Is Wrong"
 date: 2015-06-11
+place: Palo Alto, CA
 tags: tests
 categories: jcg
 description: |

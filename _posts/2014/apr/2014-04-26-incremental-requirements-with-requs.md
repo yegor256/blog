@@ -5,6 +5,7 @@
 layout: post
 title: Incremental Requirements With Requs
 date: 2014-04-26
+place: Amsterdam, Holland
 tags: xdsd specs
 description: |
   Requirements engineering can be done incrementally

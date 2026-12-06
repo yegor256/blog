@@ -5,6 +5,7 @@
 layout: post
 title: "Daily Stand-Up Meetings Are a Good Tool for a Bad Manager"
 date: 2015-01-08
+place: Palo Alto, CA
 categories: best
 tags: management agile
 description: |

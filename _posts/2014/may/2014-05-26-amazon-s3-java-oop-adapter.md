@@ -5,6 +5,7 @@
 layout: post
 title: "Object-Oriented Java Adapter of Amazon S3 SDK"
 date: 2014-05-26
+place: Amsterdam, Holland
 tags: aws java
 description: |
   jcabi-s3 is an object-oriented Java adapter for Amazon S3

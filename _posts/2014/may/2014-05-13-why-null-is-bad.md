@@ -5,6 +5,7 @@
 layout: post
 title: "Why NULL is Bad?"
 date: 2014-05-13
+place: Amsterdam, Holland
 tags: oop
 categories: best jcg
 description: |

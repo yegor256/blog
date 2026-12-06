@@ -5,6 +5,7 @@
 layout: post
 title: "How We Write a Product Vision"
 date: 2014-10-20
+place: Amsterdam, Holland
 tags: specs
 description: |
   Product Vision is a fundamental document in any software development project

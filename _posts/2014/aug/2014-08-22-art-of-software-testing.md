@@ -5,6 +5,7 @@
 layout: post
 title: "The Art of Software Testing by Glenford Myers"
 date: 2014-08-22
+place: Amsterdam, Holland
 tags: book-review testing
 description: |
   The Art of Software Testing by Glenford Myers is a classic

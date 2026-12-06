@@ -5,6 +5,7 @@
 layout: post
 title: "Why Monetary Awards Don't Work?"
 date: 2014-09-24
+place: Amsterdam, Holland
 tags: management
 description: |
   Monetary awards can be very demotivating or they

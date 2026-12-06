@@ -5,6 +5,7 @@
 layout: post
 title: "Continuous Integration is Dead"
 date: 2014-10-08
+place: Amsterdam, Holland
 tags: devops
 categories: jcg best
 description: |

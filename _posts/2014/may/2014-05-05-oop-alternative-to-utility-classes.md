@@ -5,6 +5,7 @@
 layout: post
 title: "OOP Alternative to Utility Classes"
 date: 2014-05-05
+place: Amsterdam, Holland
 tags: oop
 categories: best jcg
 description: |

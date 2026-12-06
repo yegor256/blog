@@ -5,6 +5,7 @@
 layout: post
 title: "A Compound Name Is a Code Smell"
 date: 2015-01-12
+place: Palo Alto, CA
 tags: oop
 categories: jcg
 description: |

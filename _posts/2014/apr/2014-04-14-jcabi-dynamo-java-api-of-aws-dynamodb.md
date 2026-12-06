@@ -5,6 +5,7 @@
 layout: post
 title: "Object-Oriented DynamoDB API"
 date: 2014-04-14
+place: Amsterdam, Holland
 tags: aws java jcabi
 description: |
   I created jcabi-dynamo a few months ago to make AWS SDK more object oriented;

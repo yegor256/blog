@@ -5,6 +5,7 @@
 layout: post
 title: "JAXB Is Doing It Wrong; Try Xembly"
 date: 2015-03-26
+place: Palo Alto, CA
 tags: java xml
 categories: jcg
 description: |

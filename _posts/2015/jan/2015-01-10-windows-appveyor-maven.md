@@ -5,6 +5,7 @@
 layout: post
 title: "Continuous Integration on Windows, with Appveyor and Maven"
 date: 2015-01-10
+place: Palo Alto, CA
 tags: devops
 description: |
   Appveyor is a Windows powered continuous integration

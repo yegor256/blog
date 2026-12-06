@@ -5,6 +5,7 @@
 layout: post
 title: "SASS in Java Webapp"
 date: 2014-06-26
+place: Amsterdam, Holland
 tags: java
 description: |
   SASS, as a CSS programming language, can be used effectively

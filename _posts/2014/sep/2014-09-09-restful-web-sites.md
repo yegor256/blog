@@ -5,6 +5,7 @@
 layout: post
 title: "RESTful API and a Web Site in the Same URL"
 date: 2014-09-09
+place: Amsterdam, Holland
 tags: restful xml
 description: |
   The way RESTful API-s are designed perfectly

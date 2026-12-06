@@ -5,6 +5,7 @@
 layout: post
 title: "A Few Valid Reasons to Reject a Bug Fix"
 date: 2015-06-22
+place: Palo Alto, CA
 categories: jcg
 tags: agile etiquette
 description: |

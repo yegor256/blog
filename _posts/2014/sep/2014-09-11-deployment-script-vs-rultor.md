@@ -5,6 +5,7 @@
 layout: post
 title: "Deployment Script vs. Rultor"
 date: 2014-09-11
+place: Amsterdam, Holland
 tags: rultor devops
 description: |
   Many of us have our own custom release/deployment scripts

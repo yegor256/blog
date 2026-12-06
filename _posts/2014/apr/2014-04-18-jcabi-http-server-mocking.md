@@ -5,6 +5,7 @@
 layout: post
 title: "Mocking of HTTP Server in Java"
 date: 2014-04-18
+place: Amsterdam, Holland
 tags: jcabi testing
 description: |
   HTTP server mocking in Java unit and integration

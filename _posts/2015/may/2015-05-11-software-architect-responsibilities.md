@@ -5,6 +5,7 @@
 layout: post
 title: "Three Things I Expect From a Software Architect"
 date: 2015-05-11
+place: Palo Alto, CA
 tags: architect
 description: |
   A software architect is responsible for the technical

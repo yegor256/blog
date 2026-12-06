@@ -5,6 +5,7 @@
 layout: post
 title: "XML/XPath Matchers for Hamcrest"
 date: 2014-04-28
+place: Amsterdam, Holland
 tags: xml testing
 description: |
   jcabi-matchers is a new small library that extends

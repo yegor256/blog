@@ -5,6 +5,7 @@
 layout: post
 title: "XSL Transformation in Java: An Easy Way"
 date: 2015-02-02
+place: Palo Alto, CA
 tags: xml java jcabi
 categories: jcg
 description: |

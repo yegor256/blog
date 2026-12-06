@@ -5,6 +5,7 @@
 layout: post
 title: "Worst Technical Specifications Have No Glossaries"
 date: 2015-03-16
+place: Palo Alto, CA
 tags: specs
 description: |
   A good technical specification is built around a good

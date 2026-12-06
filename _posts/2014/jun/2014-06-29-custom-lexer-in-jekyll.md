@@ -5,6 +5,7 @@
 layout: post
 title: "Custom Pygments Lexer in Jekyll"
 date: 2014-06-29
+place: Amsterdam, Holland
 tags: jekyll
 description: |
   Sometimes, you want to have your own syntax highlighting

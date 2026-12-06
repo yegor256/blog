@@ -5,6 +5,7 @@
 layout: post
 title: "Java XML Parsing Made Easy"
 date: 2014-04-24
+place: Amsterdam, Holland
 tags: xml java jcabi
 description: |
   Parsing and traversing of XML documents as a very common

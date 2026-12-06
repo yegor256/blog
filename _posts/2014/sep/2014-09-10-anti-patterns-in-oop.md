@@ -5,6 +5,7 @@
 layout: post
 title: Anti-Patterns in OOP
 date: 2014-09-10
+place: Amsterdam, Holland
 tags: oop
 description: |
   An ideal object-oriented design and architecture doesn't

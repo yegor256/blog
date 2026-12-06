@@ -5,6 +5,7 @@
 layout: post
 title: "Java Method Logging with AOP and Annotations"
 date: 2014-06-01
+place: Amsterdam, Holland
 tags: aop java jcabi
 categories: jcg
 description: |

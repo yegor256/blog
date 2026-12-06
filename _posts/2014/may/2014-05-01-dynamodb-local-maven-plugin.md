@@ -5,6 +5,7 @@
 layout: post
 title: "DynamoDB Local Maven Plugin"
 date: 2014-05-01
+place: Amsterdam, Holland
 tags: maven aws java
 description: |
   jcabi-dynamodb-maven-plugin is a Maven plugin for DynamoDB

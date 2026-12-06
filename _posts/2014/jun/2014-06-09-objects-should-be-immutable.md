@@ -5,6 +5,7 @@
 layout: post
 title: "Objects Should Be Immutable"
 date: 2014-06-09
+place: Amsterdam, Holland
 tags: oop
 categories: best jcg
 description: |
@@ -22,10 +23,6 @@ keywords:
 book: elegant-objects-1 2.6
 social:
   - reddit: https://www.reddit.com/r/programming/comments/2ld05q/proper_objects_should_be_immutable_dont_you_think/
-related:
-  - 2014/dec/2014-12-22-immutable-objects-not-dumb
-  - 2014/dec/2014-12-09-immutable-object-state-and-behavior
-  - 2016/sep/2016-09-07-gradients-of-immutability
 ---
 
 In object-oriented programming, an object is
