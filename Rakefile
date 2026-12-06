@@ -24,6 +24,7 @@ raise "Invalid encoding \"#{Encoding.default_external}\"" unless Encoding.defaul
 
 task default: [
   :pictures,
+  :stats,
   :build,
   :pages,
   :garbage,
@@ -59,6 +60,11 @@ end
 desc 'Check picture title escaping'
 task :pictures do
   ruby '_rake/test_pictures.rb'
+end
+
+desc 'Check word counting in stats'
+task :stats do
+  ruby '_rake/test_stats.rb'
 end
 
 desc 'Delete _site directory'
