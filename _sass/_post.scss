@@ -7,11 +7,17 @@
 @use 'fonts' as *;
 @use 'placeholders' as *;
 
+.masthead {
+  font-size: 2.6 * $rem;
+  line-height: 2.6 * $rem;
+  margin-top: 4.2 * $rem;
+}
+
 article {
   p {
     hyphens: auto;
-    margin-bottom: .75 * $rem;
-    margin-top: .75 * $rem;
+    margin-bottom: $rem;
+    margin-top: $rem;
 
     del {
       color: $gray;
@@ -25,7 +31,7 @@ article {
       float: left;
       font-size: 3 * $rem;
       line-height: 2.5 * $rem;
-      margin: .1 * $rem .1 * $rem 0 0;
+      margin: .1 * $rem .2 * $rem 0 0;
 
       @media all and (max-width: $width) {
         font-size: 3.5 * $rem;
@@ -62,28 +68,11 @@ article {
 }
 
 figure {
-  margin: 0;
+  margin: $rem 0;
   position: relative;
-
-  figcaption {
-    background-color: $plate;
-    bottom: $rem;
-    color: $chalk;
-    font-size: .7 * $rem;
-    left: .5 * $rem;
-    line-height: $rem;
-    max-width: 90%;
-    padding: 0.05 * $rem .5 * $rem;
-    position: absolute;
-    text-shadow: .2 * $px .2 * $px $soot;
-  }
-
-  figcaption::before {
-    content: '© ';
-  }
 }
 
-.jb-picture {
+.jb-figure {
   @media all and (max-width: $width) {
     margin-left: calc(50% - 50vw);
     max-width: none;
@@ -93,6 +82,21 @@ figure {
       display: block;
       width: 100%;
     }
+
+    figcaption {
+      margin: .3 * $rem $rem;
+    }
+  }
+
+  figcaption {
+    font-size: .7 * $rem;
+    font-style: italic;
+    line-height: .8 * $rem;
+    text-align: right;
+  }
+
+  figcaption::before {
+    content: '© ';
   }
 }
 
@@ -139,63 +143,15 @@ figure {
   font-size: .8 * $rem;
 }
 
-.buttons {
-  @extend %unprintable;
-
-  margin-bottom: .5 * $rem;
-
-  a {
-    position: relative;
-    text-decoration: none;
-
-    .count {
-      @extend %mono;
-
-      background-color: $white;
-      border: 1 * $px solid $gray;
-      color: $gray;
-      display: none;
-      font-size: .6 * $rem;
-      line-height: .7 * $rem;
-      padding: 0 .2 * $rem;
-      position: absolute;
-      right: .3 * $rem;
-      top: -.7 * $rem;
-    }
-
-    .icon {
-      $size: 1.2;
-
-      border: 1 * $px solid $gray;
-      border-radius: 50%;
-      color: $gray;
-      display: inline-block;
-      height: $size * $rem;
-      line-height: $size * $rem;
-      margin-bottom: .2 * $rem;
-      margin-right: .2 * $rem;
-      padding: .4 * $size * $rem;
-      text-align: center;
-      vertical-align: middle;
-      width: $size * $rem;
-
-      &:hover {
-        background-color: $gray;
-        color: $white;
-      }
-    }
-  }
-}
-
 .quote {
   @extend %desktop-only;
   @extend %unprintable;
 
-  border-left: 2 * $px solid $black;
+  border-left: 1.4 * $px solid $black;
   break-inside: avoid;
   float: right;
-  font-size: 1.6 * $rem;
-  line-height: 1.6 * $rem;
+  font-size: 1.4 * $rem;
+  line-height: 1.4 * $rem;
   margin: .5 * $rem -5 * $rem .5 * $rem $rem;
   padding-left: .75 * $rem;
   width: 14 * $rem;
