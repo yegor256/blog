@@ -4,12 +4,12 @@
 
 @font-face {
   font-family: "icons";
-  src: url("https://www.yegor256.com/css/icons.eot?1796556490");
-  src: url("https://www.yegor256.com/css/icons.eot?#iefix?1796556490") format("embedded-opentype"),
-       url("https://www.yegor256.com/css/icons.woff2?1796556490") format("woff2"),
-       url("https://www.yegor256.com/css/icons.woff?1796556490") format("woff"),
-       url("https://www.yegor256.com/css/icons.ttf?1796556490") format("truetype"),
-       url("https://www.yegor256.com/css/icons.svg#icons?1796556490") format("svg");
+  src: url("https://www.yegor256.com/css/icons.eot?1796635784");
+  src: url("https://www.yegor256.com/css/icons.eot?#iefix?1796635784") format("embedded-opentype"),
+       url("https://www.yegor256.com/css/icons.woff2?1796635784") format("woff2"),
+       url("https://www.yegor256.com/css/icons.woff?1796635784") format("woff"),
+       url("https://www.yegor256.com/css/icons.ttf?1796635784") format("truetype"),
+       url("https://www.yegor256.com/css/icons.svg#icons?1796635784") format("svg");
   font-weight: normal;
   font-style: normal;
 }
@@ -17,7 +17,7 @@
 @media screen and (-webkit-min-device-pixel-ratio:0) {
   @font-face {
     font-family: "icons";
-    src: url("https://www.yegor256.com/css/icons.svg#icons?1796556490") format("svg");
+    src: url("https://www.yegor256.com/css/icons.svg#icons?1796635784") format("svg");
   }
 }
 
