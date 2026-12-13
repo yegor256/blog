@@ -20,8 +20,6 @@ the way they are supposed to be used. Let's see how input/output works in a _pur
 fashion.
 
 
-{% jb_picture_body %}
-
 **Disclaimer**: The version I'm using at the time of writing is
 [0.9](https://github.com/yegor256/cactoos/releases/tag/0.9). Later versions
 may have different names of classes and a totally different design.

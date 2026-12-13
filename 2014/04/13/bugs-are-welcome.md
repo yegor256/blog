@@ -7,13 +7,13 @@ something negative and want to avoid in our projects. We want our projects to be
 "bug-free." Our customers are asking us to develop software that doesn't have
 bugs. And, we, as users, expect software to work without bugs.
 
-{% jb_picture_body %}
-
 But, let's take a look at bugs from a different angle. In [XDSD](https://www.xdsd.org), we say that
 "bugs are welcome." This means we encourage all interested parties to find bugs
 and report them. We want our team to see bugs as something that we need in our
 projects. Why?
 
+
+{% jb_picture_body %}
 
 {% badge https://www.xdsd.org/images/logo.svg M https://www.xdsd.org %}
 

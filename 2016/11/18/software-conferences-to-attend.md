@@ -9,6 +9,8 @@ I have to submit my talks. Hopefully the list will help you too,
 to make the right choice and never miss their CFP deadlines.
 
 
+{% jb_picture_body %}
+
 
 <table>
 <colgroup>

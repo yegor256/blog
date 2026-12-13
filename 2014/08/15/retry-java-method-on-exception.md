@@ -26,6 +26,8 @@ This method call will throw an exception only after three
 failed executions with a ten seconds interval between them.
 
 
+{% jb_picture_body %}
+
 [This post]({% pst 2014/jun/2014-06-01-aop-aspectj-java-method-logging %})
 explains how [jcabi-aspects](https://aspects.jcabi.com)
 works with binary weaving. This mechanism integrates AspectJ with

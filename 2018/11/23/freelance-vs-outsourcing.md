@@ -14,6 +14,8 @@ quickly shifting towards more flexible work models, which compete with full-time
 office employment and time&material contracts.
 
 
+{% jb_picture_body %}
+
 The umbrella term for this new
 trend is "freelance." The [recent IPO of Upwork](https://www.cnbc.com/2018/10/03/upwork-ceo-on-ipo-day-we-do-not-incentivize-for-less-pay-for-freelancers.html),
 with a valuation of over $1.5B, demonstrates that the demand is high and will only grow. There is a lot of space

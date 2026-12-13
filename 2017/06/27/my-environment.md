@@ -8,8 +8,6 @@ what I have and even how much I paid for them. Maybe it will be helpful
 for someone.
 
 
-{% jb_picture_body %}
-
 The page was most recently updated on the 16th of May, 2024.
 
 <img src="/images/2017/06/env-macbook.jpg" class="env-ico" alt="icon"/><br/>

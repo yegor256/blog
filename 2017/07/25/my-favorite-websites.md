@@ -8,8 +8,6 @@ list my most favorite websites and online services, which help me do my
 daily job: write code and manage projects.
 
 
-{% jb_picture_body %}
-
 <img src="/images/2017/07/sites-gmail.jpg" class="env-ico" alt="icon"/>
 <img src="/images/2017/07/sites-google-calendar.jpg" class="env-ico" alt="icon"/>
 <img src="/images/2017/07/sites-google-drive.jpg" class="env-ico" alt="icon"/><br/>

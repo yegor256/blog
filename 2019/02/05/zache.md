@@ -8,8 +8,6 @@ on timeout. After some quick research I decided to implement my own and called
 it Zache (as in "zero cache," since there is no back end). Here is how it works:
 
 
-{% jb_picture_body %}
-
 First, you create the cache:
 
 ```ruby

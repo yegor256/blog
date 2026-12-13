@@ -13,8 +13,6 @@ show you how it was solved. The code is open source and you can see it
 in the [yegor256/sixnines](https://github.com/yegor256/sixnines) GitHub repo.
 
 
-{% jb_picture_body %}
-
 ## How to bootstrap DynamoDB Local
 
 First, you need to use

@@ -12,6 +12,8 @@ And how long does it really take to close an average task?
 Can we do something to close them sooner?
 
 
+{% jb_picture_body %}
+
 This is a very common confusion, which is why I decided to write this blog post.
 When I talk to our new clients, they usually ask me how can it be that
 a small half-hour task takes five days to close and isn't that a serious
