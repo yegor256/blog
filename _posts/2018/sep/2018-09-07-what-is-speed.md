@@ -16,6 +16,9 @@ keywords:
   - microtasking
   - zerocrat
   - AI in management
+image: /images/2014/04/fear-and-loathing-adrenochrome.png
+jb_picture:
+  caption: Fear and Loathing in Las Vegas (1998) by Terry Gilliam
 ---
 
 Our [Policy](https://www.zerocracy.com/how-it-works) expects our developers
@@ -28,6 +31,8 @@ And how long does it really take to close an average task?
 Can we do something to close them sooner?
 
 <!--more-->
+
+{% jb_picture_body %}
 
 This is a very common confusion, which is why I decided to write this blog post.
 When I talk to our new clients, they usually ask me how can it be that

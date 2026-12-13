@@ -17,6 +17,9 @@ keywords:
   - aop retry method call
   - aspectjs retry method call
   - java method re-run
+image: /images/2014/04/science-of-sleep-time-machine.png
+jb_picture:
+  caption: The Science of Sleep (2006) by Michel Gondry
 ---
 
 {% badge https://www.jcabi.com/logo-square.svg S https://aspects.jcabi.com %}
@@ -43,6 +46,8 @@ This method call will throw an exception only after three
 failed executions with a ten seconds interval between them.
 
 <!--more-->
+
+{% jb_picture_body %}
 
 [This post]({% pst 2014/jun/2014-06-01-aop-aspectj-java-method-logging %})
 explains how [jcabi-aspects](https://aspects.jcabi.com)

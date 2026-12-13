@@ -17,6 +17,9 @@ keywords:
   - microtasking
   - zerocrat
   - AI in management
+image: /images/2014/04/pulp-fiction-vincent-and-jules.png
+jb_picture:
+  caption: Pulp Fiction (1994) by Quentin Tarantino
 ---
 
 <!-- this post migrated here from zerocracy.com -->
@@ -31,6 +34,8 @@ quickly shifting towards more flexible work models, which compete with full-time
 office employment and time&material contracts.
 
 <!--more-->
+
+{% jb_picture_body %}
 
 The umbrella term for this new
 trend is "freelance." The [recent IPO of Upwork](https://www.cnbc.com/2018/10/03/upwork-ceo-on-ipo-day-we-do-not-incentivize-for-less-pay-for-freelancers.html),
