@@ -78,14 +78,14 @@ figure {
     max-width: none;
     width: 100vw;
 
-    img {
-      display: block;
-      width: 100%;
-    }
-
     figcaption {
       margin: .3 * $rem $rem;
     }
+  }
+
+  img {
+    display: block;
+    width: 100%;
   }
 
   figcaption {
