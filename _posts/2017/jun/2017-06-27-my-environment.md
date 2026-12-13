@@ -29,8 +29,6 @@ for someone.
 
 <!--more-->
 
-{% jb_picture_body %}
-
 The page was most recently updated on the 16th of May, 2024.
 
 <img src="/images/2017/06/env-macbook.jpg" class="env-ico" alt="icon"/><br/>
