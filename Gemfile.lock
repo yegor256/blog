@@ -21,7 +21,7 @@ GEM
       fiber-local (~> 1.1)
       json
     csv (3.3.7)
-    date (3.6.0)
+    date (3.7.0)
     elapsed (0.3.2)
       loog (~> 0.6)
       tago (~> 0.1)
@@ -171,7 +171,7 @@ GEM
     mercenary (0.4.0)
     mini_mime (1.1.5)
     multipart-post (2.4.1)
-    net-http (0.10.0)
+    net-http (0.11.0)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
     net-imap (0.6.8)
