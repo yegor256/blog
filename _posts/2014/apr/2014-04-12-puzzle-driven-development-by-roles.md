@@ -49,6 +49,8 @@ this with a simple example.
 
 <!--more-->
 
+{% jb_picture_body %}
+
 ## Fix and Break
 
 Let's assume, for the sake of simplicity, that a project is a simple
@@ -100,8 +102,6 @@ to fix the project. He has to use the sponsor's time and money in order
 to remove all bugs and inconsistencies and return the project back
 to a "fixed" state.
 
-{% jb_picture_body %}
-
 When I say "bugs," I mean more than just software errors but also:
 
  * unclear or ambiguous [requirements]({% pst 2015/nov/2015-11-10-ten-mistakes-in-specs %})
@@ -134,8 +134,6 @@ job is to translate owner's English into
 [formal specifications]({% pst 2015/nov/2015-11-10-ten-mistakes-in-specs %}) in the SRS,
 understandable both by programmers and myself. It's not my responsibility
 to implement the feature.
-
-{% picture /images/2014/04/arizona-dream-two-beers-and-two-shots.png 0 Arizona Dream (1992) by Emir Kusturica %}
 
 My task is complete when a new version of the SRS is signed by the
 Change Control Board. I'm an interpreter for the product owners, translating
@@ -173,8 +171,6 @@ Now, I'm the [architect]({% pst 2016/jul/2016-07-21-convince-me %}),
 and my task is to implement a requirement, which has been formally specified
 in the SRS. PM is expecting a working feature from me, which I can deliver
 only when the architecture is clear and classes have been designed and implemented.
-
-{% picture /images/2014/04/science-of-sleep-time-machine.png 0 The Science of Sleep (2006) by Michel Gondry %}
 
 Being an architect, I'm responsible for assembling all of the components
 together and making sure they fit. In most cases,
@@ -228,8 +224,6 @@ of their respective tasks and the hourly rates they receive. Designers usually d
 and higher level implementations, while programmers implement all
 low-level details.
 
-{% picture /images/2014/04/pulp-fiction-vincent-and-jules.png 0 Pulp Fiction (1994) by Quentin Tarantino %}
-
 I'm a programmer and my task is to implement a class or method or to
 fix some functional bug. In most cases, I have only half an hour available.
 And, most tasks are bigger and require more time than that.
@@ -256,8 +250,6 @@ fixing and breaking at the same time.
 I'm a tester and my primary motivation is to find bugs. This may be
 contradictory to what you've heard before; but in [XDSD](https://www.xdsd.org), we plan
 to find a certain amount of bugs at every stage of the project.
-
-{% picture /images/2014/04/fear-and-loathing-adrenochrome.png 0 Fear and Loathing in Las Vegas (1998) by Terry Gilliam %}
 
 As as a tester, I receive tasks from my project manager. These tasks usually resemble "review feature X and find 10 bugs in it." The project manager
 needs a certain number of bugs to be found in order to fix the project.
