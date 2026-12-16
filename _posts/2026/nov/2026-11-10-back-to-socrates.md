@@ -67,6 +67,8 @@ We may get a generation that, as Socrates [warned][phaedrus], "will appear to be
 Some say that people still play chess, even after IBM's [Deep Blue][deepblue].
 Well, give a kid a computer that hints every move and see how interested they will be in staying at the board.
 
+{% youtube pECp1gjPWBM %}
+
 We must give [kids] something else to [motivate](https://x.com/yegor256/status/1467390909025300481) learning.
 Problems that aren't finished when an answer appears on a screen.
 How do you persuade people to work together?
