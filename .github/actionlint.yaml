@@ -1,0 +1,8 @@
+# SPDX-FileCopyrightText: Copyright (c) 2014-2026 Yegor Bugayenko
+# SPDX-License-Identifier: MIT
+---
+# GitHub-hosted label not yet included in actionlint's built-in runner list.
+# https://github.com/actions/runner-images/blob/main/README.md
+self-hosted-runner:
+  labels:
+    - ubuntu-26.04

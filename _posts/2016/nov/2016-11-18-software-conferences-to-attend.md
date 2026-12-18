@@ -25,6 +25,9 @@ style: |-
   .x-twitter { width: 7em; }
   .x-hr { border-top: 1px solid gray; }
 noindex: true
+image: /images/2014/04/arizona-dream-two-beers-and-two-shots.png
+jb_picture:
+  caption: Arizona Dream (1992) by Emir Kusturica
 ---
 
 This is _my_ list of software conferences that are worth attending,
@@ -34,6 +37,8 @@ I have to submit my talks. Hopefully the list will help you too,
 to make the right choice and never miss their CFP deadlines.
 
 <!--more-->
+
+{% jb_picture_body %}
 
 
 <table>

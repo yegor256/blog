@@ -138,7 +138,7 @@ module Jekyll
 
   def self.all_words(text)
     text
-      .gsub(/\{% highlight .+ endhighlight %\}/m, ' ')
+      .gsub(/\{% highlight .+? endhighlight %\}/m, ' ')
       .gsub(/\[([^\]]+)\]\([^)]+\)/, ' \1 ')
       .gsub(/`[^`]+`/, ' ')
       .gsub(/\{% .+ %\}/, ' ')

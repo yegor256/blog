@@ -18,6 +18,8 @@ jobs:
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: 4.0.9 # don't change this
@@ -62,7 +64,7 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: latest
-      - run: sudo npm install -g html-minifier@5.4.2
+      - run: sudo npm install -g html-minifier@5.5.2
       - run: |
           find gh-pages -name '*.html' -type f -exec \
             html-minifier --collapse-whitespace --remove-comments \

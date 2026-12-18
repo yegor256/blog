@@ -15,7 +15,7 @@ layout: default
             <code itemprop="url">{{ site.url }}{{ page.short-url }}</code>
           </p>
         {% endunless %}
-        <h1 itemprop="name headline mainEntityOfPage">{{ page.title }}</h1>
+        <h1 class="masthead" itemprop="name headline mainEntityOfPage">{{ page.title }}</h1>
         {% if page.book %}
           {{ page.book | book }}
         {% endif %}
@@ -28,6 +28,9 @@ layout: default
           {% if page.place %}
             <li class="desktop-only" itemprop="locationCreated">{{ page.place }}</li>
           {% endif %}
+          <li class="unprintable">
+            <a href="#" title="Cite it via BibTeX" onclick="$('#bibtex').toggle(); return false;">BibTeX</a>
+          </li>
           <li class="printable" itemscope="" itemprop="author" itemtype="http://schema.org/Person">
             <span itemprop="name">{{ site.author.name }}</span>
           </li>
@@ -86,36 +89,6 @@ layout: default
           </ul>
         {% endif %}
         <p class="unprintable">{{ page | yb_page_tags }}</p>
-        <nav class="buttons notranslate desktop-only">
-          <a href="https://www.facebook.com/sharer/sharer.php?u={{ site.url }}{{ page.url }}"
-            title="Share on Facebook" class="button" rel="nofollow">
-            <span class="count count-facebook">0</span>
-            <i class="icon icon-facebook notranslate" aria-hidden="true"></i>
-          </a>
-          <a href="https://twitter.com/share?url={{ site.url }}{{ page.url }}&amp;text={{ page.title | cgi_escape }}"
-            title="Share on Twitter" class="button" rel="nofollow">
-            <span class="count count-twitter">0</span>
-            <i class="icon icon-twitter notranslate" aria-hidden="true"></i>
-          </a>
-          <a href="https://www.linkedin.com/cws/share?url={{ site.url }}{{ page.url }}"
-            title="Share on LinkedIn" class="button" rel="nofollow">
-            <span class="count count-linkedin">0</span>
-            <i class="icon icon-linkedin notranslate" aria-hidden="true"></i>
-          </a>
-          <a href='https://reddit.com/submit?url={{ site.url }}{{ page.url }}%3F{{ page.date | date: "%Y-%U" }}&amp;title={{ page.title | cgi_escape }}'
-            title="Share on Reddit" class="button" rel="nofollow">
-            <span class="count count-reddit">0</span>
-            <i class="icon icon-reddit notranslate" aria-hidden="true"></i>
-          </a>
-          <a href='https://news.ycombinator.com/submitlink?u={{ site.url }}{{ page.url }}%3F{{ page.date | date: "%Y-%U" }}&amp;t={{ page.title | cgi_escape }}'
-            title="Share on Hacker News" class="button" rel="nofollow">
-            <span class="count count-hackernews">0</span>
-            <i class="icon icon-hackernews notranslate" aria-hidden="true"></i>
-          </a>
-          <a href="#" title="Cite it via BibTeX" class="button" onclick="$('#bibtex').toggle(); return false;">
-            <i class="icon icon-tex notranslate" aria-hidden="true"></i>
-          </a>
-        </nav>
       </header>
       <p class="hidden">A Markdown version of this page is available at <a href="{{ page.url | replace: '.html', '.md' }}">{{ site.url }}{{ page.url | replace: '.html', '.md' }}</a>.</p>
       <article class="main" itemprop="articleBody">

@@ -31,8 +31,6 @@ in the [yegor256/sixnines](https://github.com/yegor256/sixnines) GitHub repo.
 
 <!--more-->
 
-{% jb_picture_body %}
-
 ## How to bootstrap DynamoDB Local
 
 First, you need to use
