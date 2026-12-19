@@ -20,13 +20,20 @@ keywords:
   - phantomjs maven plugin
 ---
 
+**Disclaimer**: CasperJS is dead.
+Its authors stopped maintaining it years ago,
+and PhantomJS, which it runs on, is dead too.
+Don't use them in new projects.
+Use [Puppeteer](https://pptr.dev/)
+or [Playwright](https://playwright.dev/) instead.
+
 I'm a big fan of automated testing in general and integration
 testing in particular. I strongly believe that effort spent on
 writing tests are direct investments into
 [quality]({% pst 2017/dec/2017-12-26-software-quality-formula %}) and stability
 of the product under development.
 
-[CasperJS](http://casperjs.org/) is a testing framework on top of
+[CasperJS](https://github.com/casperjs/casperjs) is a testing framework on top of
 [PhantomJS](http://phantomjs.org/), which is a headless browser. Using
 CasperJS, we can ensure that our application responds correctly
 to requests sent by a regular web browser.
