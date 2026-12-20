@@ -24,6 +24,20 @@ jb_picture:
 
 ...
 
+
+We have always believed that our purpose is to help future generations.
+Our brain was our primary tool for that.
+However, now it's obvious that a stone (GPU) can be smarter than a human and do better job.
+The question: what is the purpose of a human in the era of AI/robots?
+Science knows that a hunan is a composition of living cells, but what means "living"?
+Hypothesis: all living organisms are vesels for a billions-of-years old Life.
+Our purpose has always been helping Life survive, by increasing comfort for our kids.
+Now, the majority of humans will return to animal life, while the minority will design and supervise robots.
+This is the only possible way to keep people happy, by giving them purpose: making kids.
+
+
+...
+
 <!--more-->
 
 {% jb_picture_body %}
@@ -35,30 +49,31 @@ A monkey, I believed, is a complicated roundworm with arms, legs, and fur.
 A roundworm is just a complicated combination of cells.
 A cell is a membrane, cytoplasm, some chemicals, and DNA.
 I believed that my life started at the moment of conception and will end when my body dies.
-Pretty simple, although sad.
 
-There is a structural question in this well explained pyramid though: what is a Human?
-Or, to rephrase it, what is the difference between a Human and a monkey, a roundworm, and a single cell?
-NNN and NNN told us that a Human is the mind living in the brain, while the body is Human's equipment.
---- who else said what? ---
+Now, a question: What differs a Human from the rest?
+It's our soul, our spirit, our creative brain, our feels for art.
+--- who said this? ---
 
-However, the appearance of ChatGPT demonstrated that mind may not need a body.
+An even more important question is: Why does Universe needs a Human?
+We used to believe that our mission as Humans were to push the World forward, in terms of science and art.
+--- who said this? ---
+
+However, the appearance of ChatGPT challenges both beliefs.
+It was successfully demonstrated that mind may not need a body.
 It may exist in a stone: a GPU.
+A stone may push science and art forward.
 
-While I'm just a zygote, it's not a yet "
+So, what's left?
+Why the World needs Humans?
 
-Recently I've stumpled upon three observations and changed my mind:
-
-  1. Both living and dead cells consist of nonliving molecules.
-
-  2. Two living cells can merge into one (a zygote).
-
-  3. Cells can outlive the organisms to which they belong (organ transplantation).
-
-
-Scientific materialism doesn't know a strong theory to explain all three.
+However, it's not the full story.
+There is one bit the materialistic picture misses.
+We don't yet know what is difference between a living and a dead cell.
+They both consist of nonliving molecules.
+However, a living cell fights for survival, while a dead one is, well, dead.
 The difference between alive and dead cell has no extra substance or weight.
----more---
+Simply put, science can't explain what is life.
+
 
 Here is my hypothesis: there is Spirit in a living cell.
 Spirit is a singular, continuously evolving phenomenon.
@@ -96,4 +111,3 @@ I suggest we recognize Spirit as a fundamental part of our identity.
 If so, immortality doesn't require the preservation of our individuality.
 We are immortal as we speak and four-billion-years old.
 If you want, you can help Spirit though: by reproduction and organ/blood donation.
-
