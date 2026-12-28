@@ -22,92 +22,32 @@ jb_picture:
   caption: Die Blechtrommel (1979) by Volker Schlöndorff
 ---
 
-...
-
-
-We have always believed that our purpose is to help future generations.
-Our brain was our primary tool for that.
-However, now it's obvious that a stone (GPU) can be smarter than a human and do better job.
-The question: what is the purpose of a human in the era of AI/robots?
-Science knows that a hunan is a composition of living cells, but what means "living"?
-Hypothesis: all living organisms are vesels for a billions-of-years old Life.
-Our purpose has always been helping Life survive, by increasing comfort for our kids.
-Now, the majority of humans will return to animal life, while the minority will design and supervise robots.
-This is the only possible way to keep people happy, by giving them purpose: making kids.
-
-
-...
-
 <!--more-->
 
 {% jb_picture_body %}
 
-All my life I've been a materialist and an atheist.
-I believed in science, biology in particular.
-I believed that I'm a monkey with a more complicated mind.
-A monkey, I believed, is a complicated roundworm with arms, legs, and fur.
-A roundworm is just a complicated combination of cells.
-A cell is a membrane, cytoplasm, some chemicals, and DNA.
-I believed that my life started at the moment of conception and will end when my body dies.
+I was told that I'm a bag of molecules.
+But science knows that a living cell is not just molecules.
+This theory doesn't answer one question:
 
-Now, a question: What differs a Human from the rest?
-It's our soul, our spirit, our creative brain, our feels for art.
---- who said this? ---
+A materialistic human mind always struggles to understand the purpose of his life.
+Indeed, if I'm a bag of molecules, what's the point of my existence?
+More specifically: why do I have to
+By keeping their brains and bodies busy most people find the answer.
+For me for example, overcoming intellectual obstacles has always been giving meaning to life.
+Like Descartes, I identified myself with my thinking.
+Now, the appearance of LLMs makes me question my belief, since I know that the mind is no magic.
+Moreover, my brain and body will soon be unemployed, replaced by robots.
+I wonder, what would be a new answer to the meaning of life question?
 
-An even more important question is: Why does Universe needs a Human?
-We used to believe that our mission as Humans were to push the World forward, in terms of science and art.
---- who said this? ---
+I found it, with a more advanced materialistic hypothesis: I'm not just a bag of molecules.
+A dead cell keeps its molecules but loses the process, which nobody can restart and only a living cell can pass on.
+Let's call this process Spirit.
+It was born somehow billion years ago and since then gets into new cells from other living cells.
+It is one and the same Spirit in each and every living cell.
+Thus, I was born billion years ago.
 
-However, the appearance of ChatGPT challenges both beliefs.
-It was successfully demonstrated that mind may not need a body.
-It may exist in a stone: a GPU.
-A stone may push science and art forward.
-
-So, what's left?
-Why the World needs Humans?
-
-However, it's not the full story.
-There is one bit the materialistic picture misses.
-We don't yet know what is difference between a living and a dead cell.
-They both consist of nonliving molecules.
-However, a living cell fights for survival, while a dead one is, well, dead.
-The difference between alive and dead cell has no extra substance or weight.
-Simply put, science can't explain what is life.
-
-
-Here is my hypothesis: there is Spirit in a living cell.
-Spirit is a singular, continuously evolving phenomenon.
-Metaphorically, Spirit is fire while cells are candles for its branches.
-A living cell is a temporary vessel for a branch of Spirit.
-
-The hypothesis goes along with all three observations:
-
-Why both living and dead cells consist of nonliving molecules?
-Spirit is not material.
-Just like ---what?---
-
-How two living cells can turn into one?
-Both spem and cell, when they met, were different vesels of the same Spirit.
-There was nothing to join in the first place: they were the same Spirit all along.
-
-How an organ can outlive an organism?
-It has never been a single living entity.
-It was a trillion cells with a trillion branches of Spirit in them.
-Some cells survive and continue carrying Spirit in an organ.
-Others die, cutting their branches of Spirit.
-
-Thus, all known cellular organisms constitute branches of the billions-of-years old Spirit.
-We don't know how it was created though, but it's still the same good old Spirit.
-We don't know whether it's immortal or one day will die.
-I would assume it depends on us, its vesels.
-
-Recent advances in AI showed us that intelligence does not necessarily require biological life.
-A piece of stone (GPU) may be smarter than a human brain.
-It's now obvious that Spirit, rather than intelligence, is what differs us from stones.
-
-Yet we tend to identify ourselves with our minds rather than with Spirit.
-
-I suggest we recognize Spirit as a fundamental part of our identity.
-If so, immortality doesn't require the preservation of our individuality.
-We are immortal as we speak and four-billion-years old.
-If you want, you can help Spirit though: by reproduction and organ/blood donation.
+This theory helps me feel no fear for AI.
+AI can take all the work done by my brain and body -- fine.
+But they never were the primary constituents of me, while meerly the vesels for the Spirit.
+The work of brain and body is just what I do, not what I am.
