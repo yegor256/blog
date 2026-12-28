@@ -16,6 +16,6 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
-      - run: npm install -g eslint@9.39.5
-      - run: npm install @eslint/js@9.39.5
+      - run: npm install -g eslint@10.16.0
+      - run: npm install @eslint/js@10.0.1
       - run: eslint --config .github/eslint.config.js

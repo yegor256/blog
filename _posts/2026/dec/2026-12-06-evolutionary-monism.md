@@ -40,21 +40,20 @@ Pretty simple, although sad.
 There is a structural question in this well explained pyramid though: what is a Human?
 Or, to rephrase it, what is the difference between a Human and a monkey, a roundworm, and a single cell?
 NNN and NNN told us that a Human is the mind living in the brain, while the body is Human's equipment.
---- who else said what? ---
+---who else said what?---
 
 However, the appearance of ChatGPT demonstrated that mind may not need a body.
 It may exist in a stone: a GPU.
 
 While I'm just a zygote, it's not a yet "
 
-Recently I've stumpled upon three observations and changed my mind:
+Recently I've stumbled upon three observations and changed my mind:
 
   1. Both living and dead cells consist of nonliving molecules.
 
   2. Two living cells can merge into one (a zygote).
 
   3. Cells can outlive the organisms to which they belong (organ transplantation).
-
 
 Scientific materialism doesn't know a strong theory to explain all three.
 The difference between alive and dead cell has no extra substance or weight.
@@ -72,7 +71,7 @@ Spirit is not material.
 Just like ---what?---
 
 How two living cells can turn into one?
-Both spem and cell, when they met, were different vesels of the same Spirit.
+Both sperm and cell, when they met, were different vessels of the same Spirit.
 There was nothing to join in the first place: they were the same Spirit all along.
 
 How an organ can outlive an organism?
@@ -84,7 +83,7 @@ Others die, cutting their branches of Spirit.
 Thus, all known cellular organisms constitute branches of the billions-of-years old Spirit.
 We don't know how it was created though, but it's still the same good old Spirit.
 We don't know whether it's immortal or one day will die.
-I would assume it depends on us, its vesels.
+I would assume it depends on us, its vessels.
 
 Recent advances in AI showed us that intelligence does not necessarily require biological life.
 A piece of stone (GPU) may be smarter than a human brain.
@@ -96,4 +95,3 @@ I suggest we recognize Spirit as a fundamental part of our identity.
 If so, immortality doesn't require the preservation of our individuality.
 We are immortal as we speak and four-billion-years old.
 If you want, you can help Spirit though: by reproduction and organ/blood donation.
-
