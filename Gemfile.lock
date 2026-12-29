@@ -43,13 +43,7 @@ GEM
     faraday-net_http (3.5.0)
       net-http (~> 0.5)
     fastimage (2.4.3)
-    ffi (1.17.4-aarch64-linux-gnu)
-    ffi (1.17.4-arm-linux-gnu)
-    ffi (1.17.4-arm64-darwin)
-    ffi (1.17.4-x64-mingw-ucrt)
-    ffi (1.17.4-x86_64-darwin)
-    ffi (1.17.4-x86_64-linux-gnu)
-    ffi (1.17.4-x86_64-linux-musl)
+    ffi (1.17.4)
     fiber-annotation (0.2.0)
     fiber-local (1.1.0)
       fiber-storage
@@ -70,7 +64,7 @@ GEM
     google-protobuf (4.37.0-x86_64-linux-musl)
       rake (~> 13.3)
     hashery (2.2.2)
-    html-proofer (5.2.3)
+    html-proofer (5.2.4)
       addressable (~> 2.3)
       async (~> 2.1)
       benchmark (~> 0.5)
@@ -313,7 +307,7 @@ GEM
       rexml (~> 3.2)
     webrick (1.9.2)
     yell (2.2.2)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   aarch64-linux
