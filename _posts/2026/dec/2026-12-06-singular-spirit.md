@@ -22,28 +22,41 @@ jb_picture:
   caption: Die Blechtrommel (1979) by Volker Schlöndorff
 ---
 
+I always believed that the purpose of my life was to solve problems.
+Like Descartes, I identified myself with my thinking.
+Then AI showed up.
+Now a stone, a GPU, can think, and soon it will do it better than me.
+What am I for, then?
+Let's make the question bigger: what are humans for?
+Even bigger: what are all living organisms for, if robots can do everything?
+I don't have an answer, but I have a hypothesis that may help.
+
 <!--more-->
 
 {% jb_picture_body %}
 
 There are two facts we observe:
-1. When a living cell dies, its molecules stay, but something disappears.
-2. A cell doesn't become alive by itself, but only when another cell makes it alive.
+First, when a living cell dies, its molecules stay, but something disappears.
+Second, a cell doesn't become alive by itself, but only when another cell makes it alive.
 
 Let's call what disappears Spirit.
 When a cell divides, one Spirit becomes two.
 When two cells merge into a zygote, two Spirits become one.
 How many of them are there?
-I have a hypothesis: there is only one, with branches in every living cell.
+My hypothesis: there is only one, with branches in every living cell.
 
 If this is true, then I am 1) 30 trillion cells, and 2) the Spirit that occupies them.
 
 This theory leads to a few conclusions:
-1. I share half of me with every living organism on Earth.
-2. Half of me is about four billion years old.
-3. Half of me is almost immortal (while there is life on Earth, down to the last cockroach).
+First, I share half of me with every living organism on Earth.
+Second, half of me is about four billion years old.
+Third, half of me is almost immortal (while there is life on Earth, down to the last cockroach).
 
-Then I ask myself: what is the purpose of the Spirit?
+So, what am I for? What are humans for? What are all living organisms for?
+If there is only one Spirit, this is one question: what is the Spirit for?
 To think? To work? To create?
-Almost every answer I try has the same counterargument: robots can do it better.
+Robots can do it better.
+To keep life going?
+Maybe, but what for?
+I don't know.
 It seems that until we find out how and why the Spirit appeared, the purpose will remain unknown.
