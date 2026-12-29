@@ -26,28 +26,26 @@ jb_picture:
 
 {% jb_picture_body %}
 
-I was told that I'm a bag of molecules.
-But science knows that a living cell is not just molecules.
-This theory doesn't answer one question:
+There are two facts we observe:
+1. In every living cell there is something immaterial on top of molecules.
+2. A cell doesn't become alive by itself, but only when another cell makes it alive.
 
-A materialistic human mind always struggles to understand the purpose of his life.
-Indeed, if I'm a bag of molecules, what's the point of my existence?
-More specifically: why do I have to
-By keeping their brains and bodies busy most people find the answer.
-For me for example, overcoming intellectual obstacles has always been giving meaning to life.
-Like Descartes, I identified myself with my thinking.
-Now, the appearance of LLMs makes me question my belief, since I know that the mind is no magic.
-Moreover, my brain and body will soon be unemployed, replaced by robots.
-I wonder, what would be a new answer to the meaning of life question?
+Let's call it Spirit --- something that exists in each cell and can't be measured.
+It can multiply itself when a new cell is born, and they can merge into a zygote.
+I have a hypothesis: it is a singular Spirit, with branches in every living cell.
+If this is true, then I am 1) 30 trillion cells, and 2) the Spirit that occupies them.
 
-I found it, with a more advanced materialistic hypothesis: I'm not just a bag of molecules.
-A dead cell keeps its molecules but loses the process, which nobody can restart and only a living cell can pass on.
-Let's call this process Spirit.
-It was born somehow billion years ago and since then gets into new cells from other living cells.
-It is one and the same Spirit in each and every living cell.
-Thus, I was born billion years ago.
+This theory leads to a few conclusions:
+1. Half of me is about four billion years old.
+2. Half of me is almost immortal (while there is life on Earth, down to the last cockroach).
+3. All living organisms on Earth are half of me.
 
-This theory helps me feel no fear for AI.
-AI can take all the work done by my brain and body -- fine.
-But they never were the primary constituents of me, while meerly the vesels for the Spirit.
-The work of brain and body is just what I do, not what I am.
+Also, a few questions:
+1. How was the Spirit born billions of years ago?
+2. Why does the Spirit leave a cell?
+3. Why do cells kill each other?
+
+The most important question is: what is the purpose of the Spirit?
+No matter how I answer this question, the counterargument is: robots can do it better.
+It seems that until we find out how and why the Spirit appeared, the purpose will remain unknown.
+
