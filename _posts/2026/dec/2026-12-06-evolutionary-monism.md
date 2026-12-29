@@ -48,4 +48,3 @@ Also, a few questions:
 The most important question is: what is the purpose of the Spirit?
 No matter how I answer this question, the counterargument is: robots can do it better.
 It seems that until we find out how and why the Spirit appeared, the purpose will remain unknown.
-
