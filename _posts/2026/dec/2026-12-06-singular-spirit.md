@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: MIT
 
 layout: post
-title: "Half of Me Is Four Billion Years Old"
+title: "I'm Four Billion Years Old"
 date: 2026-12-06
 place: Tel Aviv, Israel
 tags: ai philosophy
