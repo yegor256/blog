@@ -25,6 +25,7 @@ raise "Invalid encoding \"#{Encoding.default_external}\"" unless Encoding.defaul
 task default: [
   :pictures,
   :stats,
+  :tagging,
   :build,
   :pages,
   :garbage,
@@ -65,6 +66,11 @@ end
 desc 'Check word counting in stats'
 task :stats do
   ruby '_rake/test_stats.rb'
+end
+
+desc 'Check tag icon alternatives'
+task :tagging do
+  ruby '_rake/test_tagging.rb'
 end
 
 desc 'Delete _site directory'

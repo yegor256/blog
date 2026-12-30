@@ -96,7 +96,7 @@ module Yegor
       when 'career'
         "<img src='/images/icons/career-white.svg' alt='Career'/>"
       when 'jcabi'
-        "<img src='/images/icons/jcabi-white.svg' alt='Maven'/>"
+        "<img src='/images/icons/jcabi-white.svg' alt=''/>"
       when 'pdd'
         "<img src='/images/icons/pdd-white.svg' alt='PDD'/>"
       when 'oss'
