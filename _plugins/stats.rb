@@ -86,11 +86,11 @@ module Jekyll
       months = {}
       words = []
       site.posts.docs.each do |doc|
+        all = Jekyll.all_words(doc.content)
+        words += all
         next if doc.date.year < 2014
         m = doc.date.strftime('%Y-%m')
         months[m] = 0 unless months.key?(m)
-        all = Jekyll.all_words(doc.content)
-        words += all
         months[m] += all.length
       end
       years = months.keys.map { |m| m[0..4].to_i }.uniq
