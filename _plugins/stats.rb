@@ -28,9 +28,10 @@ module Jekyll
       context['site'].posts.each do |doc|
         words += Jekyll.all_words(doc.content)
       end
-      puts "\n#{decimal(words.length)} words in the entire blog, #{decimal(words.uniq.length)} uniques"
+      unique = words.uniq(&:downcase).length
+      puts "\n#{decimal(words.length)} words in the entire blog, #{decimal(unique)} uniques"
       "approx. #{decimal(words.length)} words in the entire blog, \
-      <a href='/words.txt'>#{decimal(words.uniq(&:downcase).length)}</a> unique ones"
+      <a href='/words.txt'>#{decimal(unique)}</a> unique ones"
     end
 
     def decimal(num)
