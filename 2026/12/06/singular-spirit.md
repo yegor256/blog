@@ -1,4 +1,4 @@
-# Half of Me Is Four Billion Years Old
+# I'm Four Billion Years Old
 
 Source: https://www.yegor256.com/2026/12/06/singular-spirit.html
 
