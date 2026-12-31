@@ -4,7 +4,7 @@
   <script type="text/javascript">
 window.location.replace(
   "https://www.google.com/search?q=" +
-  new URLSearchParams(new URL(window.location.href).search).get('q')
+  encodeURIComponent(new URLSearchParams(new URL(window.location.href).search).get('q'))
 );
 </script>
 </html>
