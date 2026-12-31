@@ -27,7 +27,7 @@ Here they are, in chronological order:
 [Buy](https://amzn.to/2y8hu3O).
 
 Niccolò Machiavelli, _Il Principe_, 1513.
-[Buy](https://amzn.to/2xeLKtt).
+[Buy](https://store.doverpublications.com/products/9780486272740).
 
 Friedrich Nietzsche, _Der Antichrist_, 1888.
 [Buy](https://amzn.to/2xeFnX2).

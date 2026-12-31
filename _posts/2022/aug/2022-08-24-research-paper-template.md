@@ -47,7 +47,7 @@ Keep the same [organizational structure](https://www.sheffield.ac.uk/academic-sk
 
 ## Title
 
-The [title](https://www.nature.com/nature-index/news-blog/how-to-write-a-good-research-science-academic-paper-title)
+The [title](https://web.archive.org/web/20220816041049/https://www.nature.com/nature-index/news-blog/how-to-write-a-good-research-science-academic-paper-title)
 is the [key message](https://www.nature.com/articles/d41586-018-02404-4) of your paper.
 
 Use [this method](https://blog.wordvice.com/how-to-write-the-perfect-title-for-your-research-paper/) to invent it.
