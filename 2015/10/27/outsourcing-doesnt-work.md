@@ -161,7 +161,7 @@ with my customers.
 Not anymore.
 
 Put yourself in their shoes. Today, a good Java developer in Ukraine
-[earns](https://www.payscale.com/research/UA/Job=Senior_Java_Developer/Salary)
+[earns](https://web.archive.org/web/20150905170308/http://www.payscale.com/research/UA/Job=Senior_Java_Developer/Salary)
 _$4,000_ a month. On top of that, this developer expects health
 insurance, a free gym membership, free lunch, paid vacation, paid sick leave, etc. At the same
 time, the price of Java time is not much higher on the market than it was years ago. Even

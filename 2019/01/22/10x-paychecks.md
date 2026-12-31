@@ -35,7 +35,7 @@ But that is not my point.
 
 What I'm interested in is the pay gap between those 10x programmers
 and everybody else. Let's take a look at the salary report from PayScale
-(I took this screenshot [from here](https://www.payscale.com/research/US/Job=Computer_Programmer/Salary)):
+(I took this screenshot [from here](https://web.archive.org/web/20181123230615/https://www.payscale.com/research/US/Job=Computer_Programmer/Salary)):
 
 {% figure /images/2019/01/payscale.png 600 %}
 
@@ -45,7 +45,7 @@ we look more closely, the salary of $100K is far from being the best on the mark
 For example, Indeed [says](https://spectrum.ieee.org/view-from-the-valley/at-work/tech-careers/what-silicon-valley-tech-jobs-pay-the-highest-salaries)
 that in Silicon Valley senior software engineers make $160K, which
 gives us the ratio of 4.4x. If we look even closer, we will see that
-_some_ programmers [make](https://www.cnet.com/news/silicon-valley-talent-wars-engineers-come-get-your-250k-salary/)
+_some_ programmers [make](https://web.archive.org/web/20190617110510/https://www.cnet.com/news/silicon-valley-talent-wars-engineers-come-get-your-250k-salary/)
 $250K or even
 [$3M](https://slate.com/business/2014/01/google-programmer-salaries.html),
 which gives us the ratio of 83x. It seems that 10x programmers exist
