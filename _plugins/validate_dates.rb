@@ -13,7 +13,7 @@ module Jekyll
       site.posts.docs.each do |post|
         prefix = post.date.strftime('_posts/%Y/%b/%Y-%m-%d-').downcase
         path = post.relative_path
-        next unless path.index('_drafts/').nil?
+        next if path.start_with?('_drafts/')
         raise "Wrong path of '#{path}', it has to start with #{prefix}" if path.index(prefix).nil?
       end
     end
