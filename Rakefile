@@ -26,6 +26,7 @@ task default: [
   :pictures,
   :stats,
   :tagging,
+  :dates,
   :build,
   :pages,
   :garbage,
@@ -71,6 +72,11 @@ end
 desc 'Check tag icon alternatives'
 task :tagging do
   ruby '_rake/test_tagging.rb'
+end
+
+desc 'Check post date validation'
+task :dates do
+  ruby '_rake/test_validate_dates.rb'
 end
 
 desc 'Delete _site directory'
